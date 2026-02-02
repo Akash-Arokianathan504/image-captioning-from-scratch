@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
+
+# model weights (DO NOT COMMIT)
+weights/*.h5
+checkpoints/
+*.ckpt
+*.index
+*.data-*
+
+# optional
+*.zip
